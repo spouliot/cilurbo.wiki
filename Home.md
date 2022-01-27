@@ -1,1 +1,21 @@
-Welcome to the cilurbo wiki!
+![screenshot](cilurbo.png)
+
+This is a proof-of-concept for implementing several ideas I have to investigate .net assemblies, largely around how good (or bad) IL linking is for applications. The basic parts, disassembler and decompiler, are useful by themselves for many other purposes.
+
+As long as this remains a proof-of-concept (before 1.0) expect many breaking changes.
+
+## Goals
+
+* Easy to build, extend and update (to latest [ICSharpCode.Decompiler](https://github.com/icsharpcode/ILSpy/tree/master/ICSharpCode.Decompiler) versions)
+* Cross platform (at least macOS and Linux)
+
+## Features
+
+* [Keyboard driven](https://github.com/spouliot/cilurbo/wiki/KeyBindings)
+* Metadata Tree
+* [View disassembly (IL)](https://github.com/spouliot/cilurbo/wiki/Dissassembler)
+* [View decompiled source code (C#)](https://github.com/spouliot/cilurbo/wiki/Decompiler)
+* View metadata tables (in progress)
+* [Gist support](https://github.com/spouliot/cilurbo/wiki/Gist)
+    * Source code: [C#](https://gist.github.com/spouliot/7f212838bba691181c6153b3e51e2d54) and [IL](https://gist.github.com/spouliot/d04409250cf7b9549000f07523efc6f4)
+    * Metadata tables
