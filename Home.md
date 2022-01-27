@@ -12,8 +12,8 @@ As long as this remains a proof-of-concept (before 1.0) expect many breaking cha
 ## Features
 
 * [Keyboard driven](https://github.com/spouliot/cilurbo/wiki/KeyBindings)
-* Metadata Tree
-* [View disassembly (IL)](https://github.com/spouliot/cilurbo/wiki/Dissassembler)
+* [Metadata Tree](https://github.com/spouliot/cilurbo/wiki/MetadataTree)
+* [View disassembly (IL)](https://github.com/spouliot/cilurbo/wiki/Disassembler)
 * [View decompiled source code (C#)](https://github.com/spouliot/cilurbo/wiki/Decompiler)
 * View metadata tables (in progress)
 * [Gist support](https://github.com/spouliot/cilurbo/wiki/Gist)
