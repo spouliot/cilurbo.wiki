@@ -18,7 +18,8 @@ As long as this remains a proof-of-concept (before 1.0) expect many breaking cha
 * View metadata tables (in progress)
 * [Gist support](https://github.com/spouliot/cilurbo/wiki/Gist)
     * Source code: [C#](https://gist.github.com/spouliot/7f212838bba691181c6153b3e51e2d54) and [IL](https://gist.github.com/spouliot/d04409250cf7b9549000f07523efc6f4)
-    * Metadata tables
+    * [Metadata tables](https://gist.github.com/spouliot/6a7ac81007849b99ce351047e16aaedc)
 * [Dash support](https://github.com/spouliot/cilurbo/wiki/Dash) : quickly open documentation for the selected item
 * Analyzers
     * [P/Invoke Finder](https://github.com/spouliot/cilurbo/wiki/AnalyzerPInvokeFinder)
+    * [Method Uses](https://github.com/spouliot/cilurbo/wiki/AnalyzerMethodUses)

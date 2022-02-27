@@ -29,6 +29,7 @@ You can always get the focus on the metadata tree by pressing the `F1` key.
 | [p] | Property (instance)     | Decompile           |
 | [R] | Assembly Reference      | Load + Goto         |
 | [r] | Module Reference        | -                   |
+| [s] | Resources               | Show as text        |
 | [T] | Type                    | Decompile + Expand  |
 
 `*` Press `ENTER` or a double click your mouse on the node to perform the action.
